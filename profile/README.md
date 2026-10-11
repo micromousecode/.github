@@ -2,7 +2,7 @@
 
 ## Micromouse Code
 
-We are Team "Micromouse" from Churchlands Primary School in Perth, Australia. In 2026, we are participating in the Robocup Jr Rescue Maze.
+We are Team "Micromouse" in Perth, Australia. In 2026, we are participating in the Robocup Jr Rescue Maze.
 
 **Our team:** Isaac, Ethan, Kaiden, Jayden
 
